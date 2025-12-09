@@ -1,0 +1,26 @@
+h1 {
+    color: mediumseagreen;
+    font-family: Helvetica, Arial;
+}
+
+#start {
+    color: indigo;
+    font-family: Helvetica, Arial;
+}
+
+ol {
+    font-family: Helvetica, Arial;
+}
+
+#end {
+    color: royalblue;
+    font-family: Helvetica, Arial;
+}
+
+.text {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
